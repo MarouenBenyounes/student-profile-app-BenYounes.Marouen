@@ -1,4 +1,4 @@
 Nom :
 Prénom :
 Classe :
-Spécialité :
+Spécialité :Informatique
