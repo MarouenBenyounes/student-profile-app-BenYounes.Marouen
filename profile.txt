@@ -2,3 +2,6 @@ Nom :
 Prénom :
 Classe :
 Spécialité :Informatique
+Spécialité :
+Email :
+Téléphone :
