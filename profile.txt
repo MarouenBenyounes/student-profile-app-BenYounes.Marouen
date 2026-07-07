@@ -2,3 +2,5 @@ Nom :
 Prénom :
 Classe :
 Spécialité :
+Email :
+Téléphone :
